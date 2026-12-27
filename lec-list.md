@@ -1,3 +1,7 @@
+# Discrete Mathematics
+## Kamala Krithivasan, IITM
+
+### Course Content
 01 - Propositional Logic
 02 - Propositional Logic (Contd.)
 03 - Predicates & Quantifiers
