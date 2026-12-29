@@ -1,7 +1,7 @@
 # Discrete Mathematics
 ## Kamala Krithivasan, IITM
 
-Youtube course      
+Youtube course          
 
 ### Course Content
 01 - Propositional Logic
